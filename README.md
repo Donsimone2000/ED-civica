@@ -1,4 +1,4 @@
 # fuzzy-happiness
 
 by Tummino, Ingallinera e Giaquinta
-semu troppo forti
+i più forti siamo noi
